@@ -35,3 +35,43 @@ Move the account management system to AWS Cognito.
 Chaturanga will support rooms. Rooms will be created automatically by the Chaturanga system.
 Rooms are places where users can "walk" into and see players in that room.
 
+Each room can have a maximum of 50 players. If all rooms are full, then Chaturanga will create a new room
+
+In the room, the following information will be visible
+- Room name
+- Player list that has
+   - player username
+   - player score
+   - availability
+
+In rooms, players will be able to
+- challenge other free players
+- watch games that are 'watchable'
+
+## Games
+
+### Invitation
+When a player wishes to challenge another player, the challenger has the following options
+- Choose colour (white, black, random)
+- Timed (5 mins, 15 mins, 30 mins, 1 hr, no limit)
+- If the game is watchable by non-players
+- Undo allowed
+
+When a player challenges another player, the challenged player gets a UI popup indicating that the player has been invited to play a game. The popup indicates the following parameters
+- Challenger username
+- Challenger points
+- Colour of challenger
+- Timing information
+
+The challenged player can reject the request and optionally send a message, and the challenger sees this message.
+
+### Gameplay
+Every game has a unique game ID
+
+The timer (if applicable) starts only after the white player makes the first move.
+Timer will pause for up to 20 seconds in case of internet getting disconnected. After this, the timer will continue to tick down.
+
+During the game, either user can resign.
+
+
+### Chat
