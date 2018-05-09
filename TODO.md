@@ -52,10 +52,11 @@ In rooms, players will be able to
 
 ### Invitation
 When a player wishes to challenge another player, the challenger has the following options
-- Choose colour (white, black, random)
-- Timed (5 mins, 15 mins, 30 mins, 1 hr, no limit)
-- If the game is watchable by non-players
-- Undo allowed
+- Choose colour (white, black, random) (default: `white`)
+- Timed (5 mins, 15 mins, 30 mins, 1 hr, no limit) (default: `no limit`)
+- If the game is watchable by non-players (default: `true`)
+- Undo allowed (default: `true`)
+- Chat allowed (default: `true`)
 
 When a player challenges another player, the challenged player gets a UI popup indicating that the player has been invited to play a game. The popup indicates the following parameters
 - Challenger username
@@ -79,3 +80,6 @@ Player can each undo moves, all the way till the beginning of the game. However,
 - Each time a player wishes to undo, the opponent receives an undo permission request. Undo is done only if the opponent agrees. Otherwise, the undoer will receive a popup that indicates that the request was rejected
 
 ### Chat
+If the game allows chat, then a chat window is displayed on the screen.
+Players should be able to chat with each other in real time.
+Players should be able to turn off chat in the middle of the game, and in this case, the opponent shouldn't be able to send messages
