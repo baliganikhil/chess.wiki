@@ -73,5 +73,9 @@ Timer will pause for up to 20 seconds in case of internet getting disconnected. 
 
 During the game, either user can resign.
 
+#### Undo
+Player can each undo moves, all the way till the beginning of the game. However, the following are the prerequisites
+- The game should be undo-able
+- Each time a player wishes to undo, the opponent receives an undo permission request. Undo is done only if the opponent agrees. Otherwise, the undoer will receive a popup that indicates that the request was rejected
 
 ### Chat
