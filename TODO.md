@@ -82,4 +82,15 @@ Player can each undo moves, all the way till the beginning of the game. However,
 ### Chat
 If the game allows chat, then a chat window is displayed on the screen.
 Players should be able to chat with each other in real time.
-Players should be able to turn off chat in the middle of the game, and in this case, the opponent shouldn't be able to send messages
+Players should be able to turn off chat in the middle of the game, and in this case, the opponent shouldn't be able to send messages.
+
+## Leaderboard
+The leaderboard will show the top 50 players at any given time. The _score_ of a player is calculated based on the document https://en.wikipedia.org/wiki/Chess_rating_system
+
+# Advanced
+This section describes automation in games
+
+## AI in Chess
+In this option,
+
+https://medium.freecodecamp.org/simple-chess-ai-step-by-step-1d55a9266977
