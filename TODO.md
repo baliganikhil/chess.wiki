@@ -74,6 +74,10 @@ Timer will pause for up to 20 seconds in case of internet getting disconnected. 
 
 During the game, either user can resign.
 
+### Piece movements
+Make sure that all the pieces are able to move to the appropriate squares.
+Make sure that special moves like castling and en passant are supported.
+
 #### Undo
 Player can each undo moves, all the way till the beginning of the game. However, the following are the prerequisites
 - The game should be undo-able
